@@ -8,7 +8,7 @@ import psycopg2
 dry_bean = fetch_ucirepo(id=602)
 X = dry_bean.data.features
 
-# Conexión
+# Conexion
 conn = psycopg2.connect(
     host="localhost",
     database="dry_beans",
